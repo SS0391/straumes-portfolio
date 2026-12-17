@@ -1,0 +1,32 @@
+:root {
+  --bg-primary: #ecebe6;
+  --bg-secondary: #dfddd5;
+  --bg-elevated: #f5f4f0;
+
+  --text-primary: #232528;
+  --text-secondary: #4d5156;
+  --text-muted: #72767c;
+
+  --accent-primary: #787c6a;
+  --accent-primary-hover: #626656;
+  --accent-secondary: #8c5a3c;
+  --accent-secondary-hover: #73482e;
+
+  --border-subtle: #d1cfc6;
+  --border-strong: #b5b2a6;
+
+  --shadow-soft: 0 8px 24px rgba(35, 37, 40, 0.06);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.5;
+  font-family: "Poppins", sans-serif;
+}
