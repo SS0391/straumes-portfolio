@@ -12,7 +12,9 @@ export default function Navbar() {
         <nav className={Styles.navLinks}>
           <Link to="/">Prosjekter</Link>
           <Link to="/">Fakta</Link>
-          <Link to="/">Kontakt meg</Link>
+          <Link to="/" className={Styles.navCta}>
+            Kontakt meg
+          </Link>
         </nav>
       </div>
     </header>
